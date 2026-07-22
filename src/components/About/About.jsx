@@ -22,7 +22,7 @@ function About() {
           </h2>
 
           <p className="text-center text-slate-400 mt-4">
-            My journey from Software Development to AI-Powered Data Analytics
+             AI-Powered Data Analytics
           </p>
         </motion.div>
 
